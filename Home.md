@@ -1,5 +1,7 @@
 Welcome to the bettertext.css wiki!
 
+[![npm version](https://badge.fury.io/js/bettertext.css.svg)](http://badge.fury.io/js/bettertext.css)
+
 ## Updating release checklist
 
 1. Search for current git-tag in source code and docs and update version number everywhere, except package.json
