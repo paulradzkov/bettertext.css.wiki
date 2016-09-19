@@ -1,5 +1,3 @@
-Welcome to the bettertext.css wiki!
-
 [![npm version](https://badge.fury.io/js/bettertext.css.svg)](http://badge.fury.io/js/bettertext.css)
 [![npm version](https://badge.fury.io/bo/bettertext.css.svg)](http://badge.fury.io/bo/bettertext.css)
 
