@@ -26,6 +26,7 @@
 - [ ] обновить `package.json` командой `npm version 1.0.X`
 - [ ] создать новый **git-tag** и обновить **changelog**
 - [ ] обновить пакет командой `npm publish`
+- [ ] обновить http://codepen.io/paulradzkov/pen/Mygdrb
 
 [editorconfig]: http://editorconfig.org/
 [editorconfig-example]:https://github.com/paulradzkov/flxgrid.css/blob/master/.editorconfig
